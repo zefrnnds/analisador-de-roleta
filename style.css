@@ -264,7 +264,24 @@ button:hover {
   font-size: 14px;
   color: #aaa;
 }
+.footer {
+  margin-top: 30px;
+  padding: 15px;
+  background: #111;
+  border-radius: 8px;
+  border: 1px solid #333;
+  font-size: 11px;
+  color: #888;
+  line-height: 1.6;
+}
 
+.footer strong {
+  color: #ffd700;
+}
+
+.footer p {
+  margin: 0;
+}
 #ultimo strong {
   font-size: 26px;
   margin: 0 8px;
@@ -277,4 +294,5 @@ button:hover {
   #perf { grid-template-columns: repeat(2, 1fr); }
   #aus { grid-template-columns: repeat(2, 1fr); }
   h1 { font-size: 20px; }
+
 }
