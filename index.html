@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎲 Roleta Analyzer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>🎲 Roleta Analyzer</h1>
+    
+    <div class="controle">
+      <input type="number" id="inp" min="0" max="36" placeholder="0-36">
+      <button onclick="add()">➕ Giro</button>
+      <button onclick="reset()" class="btn-r">🔄</button>
+    </div>
+
+    <div class="sinais-box">
+      <h2>🎯 Sinais Ativos</h2>
+      <div id="sinais"><p class="sem-sinal">✅ Sem sinais no momento</p></div>
+    </div>
+
+    <div class="alerta" id="alerta"></div>
+
+    <div class="perf-box">
+      <h2>📊 Performance</h2>
+      <div id="perf"></div>
+    </div>
+
+    <div class="aus-box">
+      <h2>📈 Ausência</h2>
+      <div id="aus"></div>
+    </div>
+
+    <div class="hist-box">
+      <h3>📜 Últimos 10 números</h3>
+      <div id="ult"></div>
+    </div>
+
+    <div id="ultimo"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
